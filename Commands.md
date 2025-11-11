@@ -26,6 +26,7 @@ To use, `!check` OR `/check`
 
 ## Top Command  
 This command shows the top richest people in the server  
+By default, shows top 10  
 To use, do `!top [amount]` OR `/top [amount]`  
 Example 1: `!top`  
 Example 2: `!top 5`  

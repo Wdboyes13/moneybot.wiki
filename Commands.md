@@ -1,5 +1,3 @@
-# Welcome to the Commands guide for MoneyBot  
-
 ## Bot command syntax guide  
 Bot commands always have the "command" part, it starts with `/` or `!` and the command name follows without space  
 In this guide, parameters are denoted like this  

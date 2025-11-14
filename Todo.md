@@ -7,7 +7,7 @@
 
 
 ## Store (Implement first)  
-- Add sqlite-vec to database to support vector data  
+- Add sqlite-vec to database to support vector data  ✅
 - Store items will be embedded into the program  
 - Store command will have subcommands (list, buy, info)  
 - Items will be given a name, description, and a 3-digit Product ID  
